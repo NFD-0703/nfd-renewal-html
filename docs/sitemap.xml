@@ -26,6 +26,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.nfd.kr/careers-architect-engineer.html" />
   </url>
   <url>
+    <loc>https://www.nfd.kr/en/careers-business-support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.nfd.kr/en/careers-business-support.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.nfd.kr/careers-business-support.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.nfd.kr/careers-business-support.html" />
+  </url>
+  <url>
+    <loc>https://www.nfd.kr/careers-business-support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.nfd.kr/en/careers-business-support.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.nfd.kr/careers-business-support.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.nfd.kr/careers-business-support.html" />
+  </url>
+  <url>
     <loc>https://www.nfd.kr/en/careers-csa-engineer.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.nfd.kr/en/careers-csa-engineer.html" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://www.nfd.kr/careers-csa-engineer.html" />

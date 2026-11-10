@@ -240,23 +240,27 @@ footer{background:var(--navy-d);padding:60px 60px 36px;}
 /* VALUES GRID */
 .val-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:20px;}
 .val-card{
-  display:grid;grid-template-columns:auto 1fr;gap:32px;
-  padding:48px 44px;border-radius:12px;
-  background:#fff;border:1px solid #DDE3EF;
-  align-items:flex-start;transition:box-shadow .3s,transform .3s,border-color .3s;
+  padding:32px;border-radius:12px;background:#fff;border:1px solid #DDE3EF;
 }
-.val-card:hover{box-shadow:0 16px 48px rgba(26,43,82,.1);transform:translateY(-4px);border-color:#1565C0;}
+.val-card-header{display:flex;align-items:center;gap:16px;margin-bottom:22px;}
 .val-icon-wrap{
-  width:72px;height:72px;border-radius:14px;
-  background:#E8F0FE;display:flex;align-items:center;justify-content:center;
-  font-size:32px;flex-shrink:0;
+  width:52px;height:52px;border-radius:12px;background:#E8F0FE;
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;
 }
-.val-body{}
-.val-num{font-family:'DM Sans',sans-serif;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#8A97AE;margin-bottom:8px;}
-.val-body h3{font-size:22px;font-weight:700;color:#1A2B52;margin-bottom:12px;}
-.val-body p{font-size:15px;font-weight:300;color:#4A5568;line-height:1.85;}
+.val-icon-wrap svg{width:28px;height:28px;}
+.val-card-header h3{font-size:22px;font-weight:700;line-height:1.4;color:#1A2B52;flex:1;min-width:0;}
+.val-num{font-family:'DM Sans',sans-serif;font-size:14px;font-weight:500;line-height:1;letter-spacing:0;color:#8A97AE;flex-shrink:0;}
+.val-card>p{font-size:15px;font-weight:400;color:#4A5568;line-height:1.9;}
 @media(max-width:1024px){.val-grid{grid-template-columns:1fr;}.cv-hero-inner{padding:60px 32px;}}
-@media(max-width:600px){.val-card{grid-template-columns:1fr;gap:20px;padding:32px 24px;}.cv-hero-inner{padding:48px 20px;}}
+@media(max-width:600px){
+  .val-card{padding:26px 24px;}
+  .val-card-header{gap:14px;margin-bottom:18px;}
+  .val-icon-wrap{width:46px;height:46px;border-radius:10px;}
+  .val-icon-wrap svg{width:25px;height:25px;}
+  .val-card-header h3{font-size:20px;}
+  .val-num{font-size:12px;}
+  .cv-hero-inner{padding:48px 20px;}
+}
 </style>
 </head><body>
 <nav id="nav">
@@ -283,36 +287,36 @@ footer{background:var(--navy-d);padding:60px 60px 36px;}
   </div>
   <div class="val-grid r">
     <div class="val-card">
-      <div class="val-icon-wrap">🏆</div>
-      <div class="val-body">
-        <div class="val-num">01 — Value</div>
+      <div class="val-card-header">
+        <div class="val-icon-wrap"><svg width="34" height="34" viewBox="0 0 32 32" fill="#1a2b52" aria-hidden="true" focusable="false"><path d="M16 2 28 7v8c0 8-5 12-12 15C9 27 4 23 4 15V7Zm-2 20 10-11-3-2-7 8-4-4-3 3Z" fill-rule="evenodd"/></svg></div>
         <h3>Ownership</h3>
-        <p>Professionals who take ownership and responsibility to achieve company goals. We seek individuals who treat every project as their own.</p>
+        <span class="val-num" aria-hidden="true">01</span>
       </div>
+      <p>Professionals who take ownership and responsibility to achieve company goals. We seek individuals who treat every project as their own.</p>
     </div>
     <div class="val-card">
-      <div class="val-icon-wrap">📈</div>
-      <div class="val-body">
-        <div class="val-num">02 — Value</div>
+      <div class="val-card-header">
+        <div class="val-icon-wrap"><svg width="34" height="34" viewBox="0 0 32 32" fill="#1a2b52" aria-hidden="true" focusable="false"><path d="M3 22h7v8H3Zm9-7h7v15h-7Zm9-8h8v23h-8ZM3 13l8-8H6V2h11v11h-3V8l-9 8Z"/></svg></div>
         <h3>Continuous Growth</h3>
-        <p>Professionals who continuously develop their expertise through learning and experience. Growth is not optional — it's part of the job.</p>
+        <span class="val-num" aria-hidden="true">02</span>
       </div>
+      <p>Professionals who continuously develop their expertise through learning and experience. Growth is not optional — it's part of the job.</p>
     </div>
     <div class="val-card">
-      <div class="val-icon-wrap">⚡</div>
-      <div class="val-body">
-        <div class="val-num">03 — Value</div>
+      <div class="val-card-header">
+        <div class="val-icon-wrap"><svg width="34" height="34" viewBox="0 0 32 32" fill="#1a2b52" aria-hidden="true" focusable="false"><path d="M14 3a13 13 0 1 0 15 15h-4a9 9 0 1 1-11-11Z"/><path d="M14 10a6 6 0 1 0 8 8h-4a2 2 0 1 1-4-4Z"/><path d="m28 1-8 8v4l-7 7 3 3 7-7h4l5-5h-5V6Z"/></svg></div>
         <h3>Execution</h3>
-        <p>Professionals who focus on both process and results to deliver the best outcomes. We value action, discipline, and follow-through.</p>
+        <span class="val-num" aria-hidden="true">03</span>
       </div>
+      <p>Professionals who focus on both process and results to deliver the best outcomes. We value action, discipline, and follow-through.</p>
     </div>
     <div class="val-card">
-      <div class="val-icon-wrap">🤝</div>
-      <div class="val-body">
-        <div class="val-num">04 — Value</div>
+      <div class="val-card-header">
+        <div class="val-icon-wrap"><svg width="34" height="34" viewBox="0 0 32 32" fill="#1a2b52" aria-hidden="true" focusable="false"><circle cx="11" cy="10" r="6"/><circle cx="24" cy="11" r="5"/><path d="M1 29v-5a10 10 0 0 1 20 0v5Zm22 0v-5c0-3-1-5-2-7a8 8 0 0 1 11 8v4Z"/></svg></div>
         <h3>Collaboration</h3>
-        <p>Professionals who build strong teamwork through open communication and collaboration. Together, we build more than we could alone.</p>
+        <span class="val-num" aria-hidden="true">04</span>
       </div>
+      <p>Professionals who build strong teamwork through open communication and collaboration. Together, we build more than we could alone.</p>
     </div>
   </div>
 </div></section>
