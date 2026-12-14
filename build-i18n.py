@@ -156,7 +156,6 @@ SERVICE_PAGES = {
     "service-operations.html",
 }
 CAREERS_PAGES = {
-    "careers-2027.html",
     "careers-business-support.html",
     "careers-values.html",
     "careers.html",
@@ -905,10 +904,9 @@ KO_TEXT = {
     "Advisory Projects": "자문 프로젝트",
     "04 — Operations Leasing": "04 — 운영 및 임대",
     "Operations Management Services.": "운영 관리 서비스.",
-    "2027 Experienced Hire Recruitment": "2027 경력사원 채용",
-    "2027 Experienced Hire": "2027 경력사원",
-    "Apply by Feb 28, 2027": "~2027년 2월 28일까지",
-    "We are hiring experienced CSA, mechanical, electrical, and automatic control engineers.": "CSA·기계설비·전기설비·자동제어 엔지니어 경력사원을 모집합니다.",
+    "Now hiring: 2027 Experienced Hire": "2027 경력사원 채용 중",
+    "Applications close Feb 28, 2027": "2027년 2월 28일까지 접수",
+    "View posting": "공고 보기",
 }
 
 LANG_CSS = """
@@ -1341,14 +1339,23 @@ def ensure_source_pages():
         )
 
 
-# Pages written in Korean already: skip the English-to-Korean word replacement so their text stays as written.
-KO_NATIVE_PAGES = {"careers-2027.html"}
+# Sections written in Korean already (the 2027 hiring posting). They are inserted after the
+# English-to-Korean word replacement, so their text stays exactly as written.
+PARTIAL_MARKERS = {"<!-- partial:careers-2027-posting -->": "careers-2027-posting.html"}
+
+
+def insert_marked_partials(text: str) -> str:
+    for marker, partial in PARTIAL_MARKERS.items():
+        if marker in text:
+            text = text.replace(marker, (PARTIALS / partial).read_text(encoding="utf-8"))
+    return text
 
 
 def build_page(filename: str, lang: str, placement: str) -> str:
     text = read_source(filename)
-    if lang == "ko" and filename not in KO_NATIVE_PAGES:
+    if lang == "ko":
         text = translate_ko(text)
+    text = insert_marked_partials(text)
     text = replace_layout_partials(text, lang, filename, placement)
     text = rewrite_assets(text, nested=placement != "root")
     text = rewrite_html_links(text, placement)

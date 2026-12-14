@@ -338,6 +338,14 @@ footer{background:var(--navy-d);padding:60px 60px 36px;}
 @media(max-width:600px){
   .intro-strip,.ks-grid,.ps-grid{grid-template-columns:1fr;}
 }
+/* ── HIRING NOTICE BAR ── */
+.hire-bar{display:flex;align-items:center;justify-content:center;gap:10px 18px;flex-wrap:wrap;margin-top:70px;padding:11px 24px;background:var(--navy);color:var(--white);font-size:14.5px;line-height:1.5;text-align:center;}
+.hire-bar b{font-weight:700;}
+.hire-bar .hb-dot{width:7px;height:7px;border-radius:50%;background:#64B5F6;flex-shrink:0;}
+.hire-bar .hb-go{color:#90CAF9;font-weight:700;white-space:nowrap;}
+.hire-bar:hover .hb-go{color:var(--white);}
+.hire-bar + #hero{margin-top:0;height:calc(100vh - 114px);}
+@media(max-width:600px){.hire-bar{font-size:13px;padding:10px 16px;gap:4px 10px;}}
 </style>
 
 <style>
@@ -504,6 +512,8 @@ gtag('config', 'AW-18304743928');
   <button class="n-toggle" type="button" aria-label="Open navigation menu" aria-controls="nav-menu" aria-expanded="false"><span></span><span></span><span></span></button>
 </nav>
 
+
+<a href="careers.html" class="hire-bar"><span class="hb-dot"></span><b>Now hiring: 2027 Experienced Hire</b><span>Applications close Feb 28, 2027</span><span class="hb-go">View posting →</span></a>
 
 <section id="hero">
   <div class="hero-bg"></div>
