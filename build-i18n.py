@@ -904,7 +904,7 @@ KO_TEXT = {
     "Advisory Projects": "자문 프로젝트",
     "04 — Operations Leasing": "04 — 운영 및 임대",
     "Operations Management Services.": "운영 관리 서비스.",
-    "Now hiring: 2027 Experienced Hire": "2027 경력사원 채용 중",
+    "Now hiring: 2027 New Grad &amp; Experienced": "2027 신입·경력사원 채용 중",
     "Applications close Feb 28, 2027": "2027년 2월 28일까지 접수",
     "View posting": "공고 보기",
 }
